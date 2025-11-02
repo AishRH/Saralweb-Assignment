@@ -1,0 +1,12 @@
+{
+  "name": "saralweb-assignment",
+  "version": "1.0.0",
+  "description": "This Node.js module merges discontinuous time ranges into sorted, non-overlapping intervals, treating small gaps (below a given threshold) as continuous.",
+  "main": "my-module.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
